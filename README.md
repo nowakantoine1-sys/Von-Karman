@@ -30,6 +30,8 @@ Sur 800 itérations, on voit se former les deux tourbillons de recirculation der
 
 La démarche complète (modèle, bounce-back, conditions aux limites, algorithme) est dans la [présentation](presentation.pdf).
 
+Nous avons aussi testé d'autres obstacles (profil d'aile NACA, triangle, voiture de profil…) dans une version intermédiaire du code : voir [`essais/`](essais/).
+
 ## Lancer la simulation
 
 Dans MATLAB, depuis le dossier du projet :
@@ -53,3 +55,4 @@ main_project
 | `ro.m`, `u.m` | Densité et vitesse macroscopiques |
 | `presentation.pdf` | Présentation du projet |
 | `media/` | Animations des résultats |
+| `essais/` | Version intermédiaire avec d'autres obstacles testés (aile NACA, triangle, voiture…) |
